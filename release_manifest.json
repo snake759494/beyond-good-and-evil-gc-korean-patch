@@ -1,0 +1,18 @@
+{
+ "version": "v1.3",
+ "date": "2026-11-27",
+ "game": "Beyond Good & Evil (USA) (En,Es) / GGEE41 / GameCube (ISO)",
+ "asset": "BeyondGoodAndEvil_KR_v1.3.xdelta",
+ "asset_size": 87687795,
+ "asset_sha256": "eef869867b4ef42fb54249fd5795751d639ffe9e681d60dad0724bf0c728d76d",
+ "xdelta_options": "xdelta3 -e -0 (no compression)",
+ "source_iso_size": 1459978240,
+ "source_iso_md5": "2142ae6ee5f2ab49583b193d521aec07",
+ "source_iso_sha1": "e66bb146ceac59d4b3f4281b2dc9501ffef92d7d",
+ "source_iso_sha256": "05ffa92fefb31ac6c8d446435df2f9e2d548254b6e769f1f20f859809fb77822",
+ "source_rvz_md5": "c46ae17da25d24f6114564ba19b10b01",
+ "output_iso_size": 1459978240,
+ "output_iso_md5": "2e4e91d1b5f1e7b20e1c1269adac9e23",
+ "output_iso_sha1": "080f62cfe9b24c01e35f605604520ca3fc200115",
+ "output_iso_sha256": "5eae4c0a2ce8042c0f370ef37b355eaf43e1f827574f8e758c7bee6445781c2c"
+}
